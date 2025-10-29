@@ -1,0 +1,60 @@
+@font-face {
+    font-display: swap;
+    font-family: 'Work Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/work-sans-v24-latin-regular.woff2') format('woff2');
+  }
+
+  @font-face {
+    font-display: swap;
+    font-family: 'Work Sans';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/work-sans-v24-latin-600.woff2') format('woff2');
+  }
+
+@font-face {
+    font-display: swap; 
+    font-family: 'Space Mono';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/space-mono-v17-latin-regular.woff2') format('woff2');
+  }
+body{
+    background-color: #2B2B2B;
+    font-family: 'Work Sans' , sans-serif;
+}
+.fonttext{
+    font-family:'Space Mono' , monospace;
+
+}
+.container{
+    max-width: 1280px;
+    margin:  0 auto;
+}
+
+.containers{
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+.section-bg{
+  background-image: url("/images/bg.jpg");
+  background-repeat: no-repeat;
+  background-size: cover ;
+  background-position: center;
+  height: 100%;
+
+}
+
+@media(max-width:766px){
+  .section-bg{
+    background-image: url("/images/bg2.png");
+    background-repeat: no-repeat;
+    background-size: cover ;
+    background-position: center;
+    height: 100%;
+  
+  }
+}
